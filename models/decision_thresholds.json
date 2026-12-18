@@ -1,0 +1,6 @@
+{
+    "Logistic Regression": 0.9221965828144081,
+    "Random Forest": 0.638252834575376,
+    "Hist Gradient Boosting": 0.9276058675357031,
+    "XGBoost": 0.7683179378509521
+}
